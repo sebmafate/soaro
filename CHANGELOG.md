@@ -4,9 +4,7 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## [Unreleased]
 
-## [1.2.0-beta1] - 2026-11-18
-
-This is a beta of 1.2.0. It is a pre-release: the automatic update does not offer it, so download it from the release page. Please report what you find at https://github.com/sebmafate/soaro/issues.
+## [1.2.0] - 2026-12-07
 
 ### Added
 
