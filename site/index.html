@@ -73,7 +73,7 @@
       "name": "Soaro",
       "url": "https://soaro.app/",
       "description": "Soaro is a free, open source Mac app. It watches CPU, GPU, memory, disk, network and battery from the menu bar and helps keep your Mac clean. No tracking.",
-      "softwareVersion": "1.1.0",
+      "softwareVersion": "1.2.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "macOS 14 or later",
       "softwareRequirements": "Apple silicon Mac",
@@ -100,6 +100,8 @@
         "Load per core, temperatures, fans and power draw",
         "Battery health, cycle count and energy impact per app",
         "VPN detection and network traffic per app",
+        "Menu bar values in the order you choose, with your own color thresholds",
+        "Country flag of your public IP in the menu bar, if you turn the lookup on",
         "30-day history",
         "Cleanup of caches, large files, inactive dev projects and apps",
         "Cleanup of Xcode simulators, Android emulators and the Docker build cache",
@@ -151,11 +153,11 @@
 <main id="main">
   <div class="hero">
     <div class="wrap">
-      <div class="menubar" role="img" aria-label="Illustration of the menu bar with Soaro: CPU 34% in the normal color, GPU 72% in orange, memory 83% in red, disk 97% in scarlet, battery 67%, then the network speed"><img class="mb-app" src="icon.svg" alt="" width="18" height="18"><span class="mb-item lv1"><span class="mb-l">CPU</span><span class="mb-v">34%</span></span><span class="mb-item lv2"><span class="mb-l">GPU</span><span class="mb-v">72%</span></span><span class="mb-item lv3"><span class="mb-l">RAM</span><span class="mb-v">83%</span></span><span class="mb-item lv4"><span class="mb-l">SSD</span><span class="mb-v">97%</span></span><span class="mb-item lv1 mb-wide"><span class="mb-l">BAT</span><span class="mb-v">67%</span></span><span class="mb-item lv1 mb-wide"><span class="mb-l">↑ 310 KB/s</span><span class="mb-v">↓ 2.4 MB/s</span></span><span class="mb-clock mb-wide">Fri Nov 20  9:41</span></div>
-      <p class="caption">The menu bar, drawn here as an illustration. A value turns orange, red, then scarlet as it gets worse.</p>
+      <div class="menubar" role="img" aria-label="Illustration of the menu bar with Soaro: CPU 34% in the normal color, GPU 72% in orange, memory 83% in red, disk 97% in scarlet, then the network speed, the flag of the public IP country and the battery at 67%"><img class="mb-app" src="icon.svg" alt="" width="18" height="18"><span class="mb-item lv1"><span class="mb-l">CPU</span><span class="mb-v">34%</span></span><span class="mb-item lv2"><span class="mb-l">GPU</span><span class="mb-v">72%</span></span><span class="mb-item lv3"><span class="mb-l">RAM</span><span class="mb-v">83%</span></span><span class="mb-item lv4"><span class="mb-l">SSD</span><span class="mb-v">97%</span></span><span class="mb-item lv1 mb-wide"><span class="mb-l">↑ 310 KB/s</span><span class="mb-v">↓ 2.4 MB/s</span></span><img class="mb-flag mb-wide" src="flags/fr.svg" alt="" width="18" height="13"><span class="mb-batt-item mb-wide"><svg class="mb-batt" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><rect x=".5" y=".5" width="20" height="11" rx="3" fill="none" stroke="currentColor" opacity=".55"/><rect x="2" y="2" width="11.4" height="8" rx="1.8" fill="currentColor"/><path d="M22 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".55"/></svg><span>67%</span></span><span class="mb-clock mb-wide">Fri Nov 20  9:41</span></div>
+      <p class="caption">The menu bar, drawn here as an illustration. A value turns orange, red, then scarlet as it gets worse. The country flag shows only if you turn on the public IP lookup.</p>
       <div class="hero-grid">
         <div class="hero-text">
-          <a class="pill" href="https://github.com/sebmafate/soaro/blob/main/CHANGELOG.md"><strong>Version 1.1.0</strong> Cleanup for simulators, Android emulators, Docker and NuGet</a>
+          <a class="pill" href="https://github.com/sebmafate/soaro/blob/main/CHANGELOG.md"><strong>Version 1.2.0</strong> A sharper menu bar, in the order you want</a>
           <h1>A lighter Mac.</h1>
           <p class="lead">Soaro lives in your menu bar. It watches CPU, GPU, memory, disk, network and battery, and tells you what to do when something goes wrong.</p>
           <div class="actions">
@@ -176,19 +178,19 @@
       <p class="intro">Open the panel from the menu bar for a quick look, or keep the full window on your desktop. Everything is measured on your Mac, in real time.</p>
       <div class="bento">
       <article class="tile wide">
-        <div class="tile-text"><h3>In the menu bar</h3><p>Choose what you want to see, next to the clock. A value turns <strong class="lv2">orange</strong>, <strong class="lv3">red</strong>, then <strong class="lv4">scarlet</strong> as it gets worse. You choose the thresholds, and hovering over the icon tells you why something is colored.</p></div>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/en-settings-dark-946.webp 946w, screenshots/en-settings-dark.webp 1892w" sizes="(min-width: 760px) 640px, calc(100vw - 100px)"><img class="shot" src="screenshots/en-settings-light-946.webp" srcset="screenshots/en-settings-light-946.webp 946w, screenshots/en-settings-light.webp 1892w" sizes="(min-width: 760px) 640px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Settings with the choice of values shown in the menu bar and the color thresholds"></picture>
+        <div class="tile-text"><h3>In the menu bar</h3><p>Choose what you want to see, next to the clock, and drag the items into your order, with a live preview. A value turns <strong class="lv2">orange</strong>, <strong class="lv3">red</strong>, then <strong class="lv4">scarlet</strong> as it gets worse. You set the thresholds by dragging handles on one track, and hovering over the icon tells you why something is colored.</p></div>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/en-settings-dark-946.webp 946w, screenshots/en-settings-dark.webp 1892w" sizes="(min-width: 760px) 640px, calc(100vw - 100px)"><img class="shot" src="screenshots/en-settings-light-946.webp" srcset="screenshots/en-settings-light-946.webp 946w, screenshots/en-settings-light.webp 1892w" sizes="(min-width: 760px) 640px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Settings with a preview of the menu bar, the order of its items and the color thresholds"></picture>
       </article>
       <article class="tile">
-        <div class="tile-text"><h3>Performance</h3><p>Load per core, with efficiency and performance cores apart. Memory pressure, swap and compressed memory. Disk speed and SMART status. Temperatures, fans and power draw.</p></div>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/en-performance-dark-946.webp 946w, screenshots/en-performance-dark.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)"><img class="shot" src="screenshots/en-performance-light-946.webp" srcset="screenshots/en-performance-light-946.webp 946w, screenshots/en-performance-light.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Performance tab with one bar per CPU core and memory details"></picture>
+        <div class="tile-text"><h3>Performance</h3><p>Load per core, with efficiency and performance cores apart. Memory split into apps, system, compressed and cache, with pressure and swap. Disk speed and SMART status. Temperatures, fans and power draw.</p></div>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/en-performance-dark-946.webp 946w, screenshots/en-performance-dark.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)"><img class="shot" src="screenshots/en-performance-light-946.webp" srcset="screenshots/en-performance-light-946.webp 946w, screenshots/en-performance-light.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Performance tab with one bar per CPU core and the memory bar split by kind of use"></picture>
       </article>
       <article class="tile">
         <div class="tile-text"><h3>Battery</h3><p>Is your battery still good? Which app drains it? Health and cycle count, charging power in watts, and the energy impact of each app.</p></div>
         <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/en-battery-dark-946.webp 946w, screenshots/en-battery-dark.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)"><img class="shot" src="screenshots/en-battery-light-946.webp" srcset="screenshots/en-battery-light-946.webp 946w, screenshots/en-battery-light.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Battery tab with charge level, health and energy impact by app"></picture>
       </article>
       <article class="tile">
-        <div class="tile-text"><h3>Network</h3><p>Speed, volume, and who is using your connection: traffic per app, VPN detection done locally, Wi-Fi quality and latency. Public IP and country, if you turn it on.</p></div>
+        <div class="tile-text"><h3>Network</h3><p>Speed, volume, and who is using your connection: traffic per app, VPN detection done locally, Wi-Fi quality and latency. Public IP and country, if you turn it on, with the country flag next to the speed in the menu bar.</p></div>
         <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/en-network-dark-946.webp 946w, screenshots/en-network-dark.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)"><img class="shot" src="screenshots/en-network-light-946.webp" srcset="screenshots/en-network-light-946.webp 946w, screenshots/en-network-light.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Network tab with download and upload speed, VPN status and traffic per app"></picture>
       </article>
       <article class="tile">
@@ -203,7 +205,7 @@
     <div class="wrap">
       <div class="split">
         <div>
-          <p class="eyebrow">New in 1.1.0</p>
+          <p class="eyebrow">Developer cleanup</p>
           <h2>Cleanup, made for people who build things</h2>
           <p class="intro">Soaro finds what your tools leave behind, shows the real size, and removes only what you check.</p>
           <dl class="tools-list">
@@ -256,7 +258,7 @@
       <dl class="facts">
         <div><dt>History</dt><dd>Stays in <code>~/Library/Application Support/Soaro</code>.</dd></div>
         <div><dt>Latency test</dt><dd>A small ping to 1.1.1.1. <strong>Off</strong> until you turn it on.</dd></div>
-        <div><dt>Public IP and country</dt><dd>A third-party service sees your public IP. <strong>Off</strong> until you turn it on.</dd></div>
+        <div><dt>Public IP and country</dt><dd>A third-party service sees your public IP. <strong>Off</strong> until you turn it on. Soaro then asks while the Network tab is open or the flag shows in the menu bar: about every 5 minutes, and after a network or VPN change.</dd></div>
         <div><dt>Updates</dt><dd>Once a day, Soaro downloads a small public file to know if a new version exists. It sends no personal data. You can turn it off.</dd></div>
         <div><dt>This website</dt><dd>Counts visits with <a href="https://umami.is">Umami</a>, an open source tool. It sets no cookie, does not follow you from site to site, and respects the "Do Not Track" setting. The app sends nothing of this kind.</dd></div>
       </dl>
@@ -303,7 +305,7 @@
         <li><span>Open Soaro. It appears in the menu bar.</span></li>
       </ol>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/sebmafate/soaro/releases/latest">Download Soaro 1.1.0</a>
+        <a class="btn primary" href="https://github.com/sebmafate/soaro/releases/latest">Download Soaro 1.2.0</a>
         <a class="btn ghost" href="https://github.com/sebmafate/soaro">Source code</a>
       </div>
     </div>
