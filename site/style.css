@@ -66,6 +66,8 @@ header.site nav a:hover { color: var(--ink); }
 .mb-l { font-size: 9.5px; letter-spacing: .04em; opacity: .85; }
 .mb-v { font-size: 14px; margin-top: 2px; }
 .mb-clock { font-size: 14px; }
+.mb-flag { border-radius: 2px; }
+.mb-batt-item { display: flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .lv1 { color: var(--bar-ink); }
 .caption { margin: 8px 2px 0; font-size: 13px; color: var(--muted); }
 @media (max-width: 620px) { .menubar { gap: 14px; } .mb-wide { display: none; } }

@@ -73,7 +73,7 @@
       "name": "Soaro",
       "url": "https://soaro.app/fr/",
       "description": "Soaro est une app Mac gratuite et open source. Elle surveille CPU, GPU, mémoire, disque, réseau et batterie depuis la barre de menus. Aucun pistage.",
-      "softwareVersion": "1.1.0",
+      "softwareVersion": "1.2.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "macOS 14 or later",
       "softwareRequirements": "Apple silicon Mac",
@@ -100,6 +100,8 @@
         "Charge par cœur, températures, ventilateurs et consommation",
         "Santé de la batterie, cycles et impact énergétique par app",
         "Détection du VPN et trafic réseau par app",
+        "Valeurs de la barre de menus dans l'ordre que vous choisissez, avec vos seuils de couleur",
+        "Drapeau du pays de votre IP publique dans la barre de menus, si vous activez la recherche",
         "Historique sur 30 jours",
         "Nettoyage des caches, des gros fichiers, des projets de dev inactifs et des apps",
         "Nettoyage des simulateurs Xcode, des émulateurs Android et du cache de build Docker",
@@ -151,11 +153,11 @@
 <main id="main">
   <div class="hero">
     <div class="wrap">
-      <div class="menubar" role="img" aria-label="Illustration de la barre de menus avec Soaro : CPU 34 % dans la couleur normale, GPU 72 % en orange, mémoire 83 % en rouge, disque 97 % en écarlate, batterie 67 %, puis le débit réseau"><img class="mb-app" src="../icon.svg" alt="" width="18" height="18"><span class="mb-item lv1"><span class="mb-l">CPU</span><span class="mb-v">34 %</span></span><span class="mb-item lv2"><span class="mb-l">GPU</span><span class="mb-v">72 %</span></span><span class="mb-item lv3"><span class="mb-l">RAM</span><span class="mb-v">83 %</span></span><span class="mb-item lv4"><span class="mb-l">SSD</span><span class="mb-v">97 %</span></span><span class="mb-item lv1 mb-wide"><span class="mb-l">BAT</span><span class="mb-v">67 %</span></span><span class="mb-item lv1 mb-wide"><span class="mb-l">↑ 310 Ko/s</span><span class="mb-v">↓ 2,4 Mo/s</span></span><span class="mb-clock mb-wide">Ven. 20 nov.  9:41</span></div>
-      <p class="caption">La barre de menus, dessinée ici pour l'illustration. Une valeur passe à l'orange, au rouge, puis à l'écarlate quand elle se dégrade.</p>
+      <div class="menubar" role="img" aria-label="Illustration de la barre de menus avec Soaro : CPU 34 % dans la couleur normale, GPU 72 % en orange, mémoire 83 % en rouge, disque 97 % en écarlate, puis le débit réseau, le drapeau du pays de l'IP publique et la batterie à 67 %"><img class="mb-app" src="../icon.svg" alt="" width="18" height="18"><span class="mb-item lv1"><span class="mb-l">CPU</span><span class="mb-v">34 %</span></span><span class="mb-item lv2"><span class="mb-l">GPU</span><span class="mb-v">72 %</span></span><span class="mb-item lv3"><span class="mb-l">RAM</span><span class="mb-v">83 %</span></span><span class="mb-item lv4"><span class="mb-l">SSD</span><span class="mb-v">97 %</span></span><span class="mb-item lv1 mb-wide"><span class="mb-l">↑ 310 Ko/s</span><span class="mb-v">↓ 2,4 Mo/s</span></span><img class="mb-flag mb-wide" src="../flags/fr.svg" alt="" width="18" height="13"><span class="mb-batt-item mb-wide"><svg class="mb-batt" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><rect x=".5" y=".5" width="20" height="11" rx="3" fill="none" stroke="currentColor" opacity=".55"/><rect x="2" y="2" width="11.4" height="8" rx="1.8" fill="currentColor"/><path d="M22 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".55"/></svg><span>67 %</span></span><span class="mb-clock mb-wide">Ven. 20 nov.  9:41</span></div>
+      <p class="caption">La barre de menus, dessinée ici pour l'illustration. Une valeur passe à l'orange, au rouge, puis à l'écarlate quand elle se dégrade. Le drapeau du pays n'apparaît que si vous activez la recherche de l'IP publique.</p>
       <div class="hero-grid">
         <div class="hero-text">
-          <a class="pill" href="https://github.com/sebmafate/soaro/blob/main/CHANGELOG.md"><strong>Version 1.1.0</strong> Nettoyage des simulateurs, des émulateurs Android, de Docker et de NuGet</a>
+          <a class="pill" href="https://github.com/sebmafate/soaro/blob/main/CHANGELOG.md"><strong>Version 1.2.0</strong> Une barre de menus plus nette, dans l'ordre que vous voulez</a>
           <h1>Un Mac plus léger.</h1>
           <p class="lead">Soaro vit dans la barre de menus. Elle surveille CPU, GPU, mémoire, disque, réseau et batterie, et vous dit quoi faire quand quelque chose ne va pas.</p>
           <div class="actions">
@@ -176,19 +178,19 @@
       <p class="intro">Ouvrez le panneau depuis la barre de menus pour un coup d'œil, ou gardez la fenêtre complète sur le bureau. Tout est mesuré sur votre Mac, en temps réel.</p>
       <div class="bento">
       <article class="tile wide">
-        <div class="tile-text"><h3>Dans la barre de menus</h3><p>Choisissez ce que vous voulez voir, à côté de l'horloge. Une valeur passe à l'<strong class="lv2">orange</strong>, au <strong class="lv3">rouge</strong>, puis à l'<strong class="lv4">écarlate</strong> quand elle se dégrade. Vous choisissez les seuils, et le survol de l'icône vous dit pourquoi une valeur est colorée.</p></div>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/fr-settings-dark-946.webp 946w, ../screenshots/fr-settings-dark.webp 1892w" sizes="(min-width: 760px) 640px, calc(100vw - 100px)"><img class="shot" src="../screenshots/fr-settings-light-946.webp" srcset="../screenshots/fr-settings-light-946.webp 946w, ../screenshots/fr-settings-light.webp 1892w" sizes="(min-width: 760px) 640px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Réglages avec le choix des valeurs affichées dans la barre de menus et les seuils de couleur"></picture>
+        <div class="tile-text"><h3>Dans la barre de menus</h3><p>Choisissez ce que vous voulez voir, à côté de l'horloge, et glissez les éléments dans votre ordre, avec un aperçu en direct. Une valeur passe à l'<strong class="lv2">orange</strong>, au <strong class="lv3">rouge</strong>, puis à l'<strong class="lv4">écarlate</strong> quand elle se dégrade. Vous réglez les seuils en faisant glisser des poignées sur une seule piste, et le survol de l'icône vous dit pourquoi une valeur est colorée.</p></div>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/fr-settings-dark-946.webp 946w, ../screenshots/fr-settings-dark.webp 1892w" sizes="(min-width: 760px) 640px, calc(100vw - 100px)"><img class="shot" src="../screenshots/fr-settings-light-946.webp" srcset="../screenshots/fr-settings-light-946.webp 946w, ../screenshots/fr-settings-light.webp 1892w" sizes="(min-width: 760px) 640px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Réglages avec un aperçu de la barre de menus, l'ordre des éléments et les seuils de couleur"></picture>
       </article>
       <article class="tile">
-        <div class="tile-text"><h3>Performances</h3><p>Charge par cœur, cœurs d'efficacité et de performance séparés. Pression mémoire, swap et mémoire compressée. Débit et état SMART du disque. Températures, ventilateurs et consommation.</p></div>
-        <picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/fr-performance-dark-946.webp 946w, ../screenshots/fr-performance-dark.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)"><img class="shot" src="../screenshots/fr-performance-light-946.webp" srcset="../screenshots/fr-performance-light-946.webp 946w, ../screenshots/fr-performance-light.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Onglet Performances avec une barre par cœur du processeur et le détail de la mémoire"></picture>
+        <div class="tile-text"><h3>Performances</h3><p>Charge par cœur, cœurs d'efficacité et de performance séparés. Mémoire répartie entre apps, système, compressée et cache, avec la pression et le swap. Débit et état SMART du disque. Températures, ventilateurs et consommation.</p></div>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/fr-performance-dark-946.webp 946w, ../screenshots/fr-performance-dark.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)"><img class="shot" src="../screenshots/fr-performance-light-946.webp" srcset="../screenshots/fr-performance-light-946.webp 946w, ../screenshots/fr-performance-light.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Onglet Performances avec une barre par cœur du processeur et la barre de mémoire découpée par type d'usage"></picture>
       </article>
       <article class="tile">
         <div class="tile-text"><h3>Batterie</h3><p>Votre batterie est-elle encore en forme ? Quelle app la vide ? Santé et nombre de cycles, puissance de charge en watts, et impact énergétique de chaque app.</p></div>
         <picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/fr-battery-dark-946.webp 946w, ../screenshots/fr-battery-dark.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)"><img class="shot" src="../screenshots/fr-battery-light-946.webp" srcset="../screenshots/fr-battery-light-946.webp 946w, ../screenshots/fr-battery-light.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Onglet Batterie avec le niveau de charge, la santé et l'impact énergétique par app"></picture>
       </article>
       <article class="tile">
-        <div class="tile-text"><h3>Réseau</h3><p>Débit, volume, et qui utilise votre connexion : trafic par app, détection du VPN faite en local, qualité du Wi-Fi et latence. IP publique et pays, si vous l'activez.</p></div>
+        <div class="tile-text"><h3>Réseau</h3><p>Débit, volume, et qui utilise votre connexion : trafic par app, détection du VPN faite en local, qualité du Wi-Fi et latence. IP publique et pays, si vous l'activez, avec le drapeau du pays à côté du débit dans la barre de menus.</p></div>
         <picture><source media="(prefers-color-scheme: dark)" srcset="../screenshots/fr-network-dark-946.webp 946w, ../screenshots/fr-network-dark.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)"><img class="shot" src="../screenshots/fr-network-light-946.webp" srcset="../screenshots/fr-network-light-946.webp 946w, ../screenshots/fr-network-light.webp 1892w" sizes="(min-width: 760px) 520px, calc(100vw - 100px)" width="946" height="782" decoding="async" loading="lazy" alt="Onglet Réseau avec les débits descendant et montant, l'état du VPN et le trafic par app"></picture>
       </article>
       <article class="tile">
@@ -203,7 +205,7 @@
     <div class="wrap">
       <div class="split">
         <div>
-          <p class="eyebrow">Nouveau dans la 1.1.0</p>
+          <p class="eyebrow">Nettoyage pour développeurs</p>
           <h2>Un nettoyage pensé pour ceux qui fabriquent des choses</h2>
           <p class="intro">Soaro retrouve ce que vos outils laissent derrière eux, affiche la taille réelle, et ne supprime que ce que vous cochez.</p>
           <dl class="tools-list">
@@ -256,7 +258,7 @@
       <dl class="facts">
         <div><dt>Historique</dt><dd>Il reste dans <code>~/Library/Application Support/Soaro</code>.</dd></div>
         <div><dt>Test de latence</dt><dd>Un petit ping vers 1.1.1.1. <strong>Désactivé</strong> tant que vous ne l'activez pas.</dd></div>
-        <div><dt>IP publique et pays</dt><dd>Un service tiers voit votre IP publique. <strong>Désactivé</strong> tant que vous ne l'activez pas.</dd></div>
+        <div><dt>IP publique et pays</dt><dd>Un service tiers voit votre IP publique. <strong>Désactivé</strong> tant que vous ne l'activez pas. Soaro l'interroge ensuite quand l'onglet Réseau est ouvert ou que le drapeau est affiché dans la barre de menus : environ toutes les 5 minutes, et après un changement de réseau ou de VPN.</dd></div>
         <div><dt>Mises à jour</dt><dd>Une fois par jour, Soaro télécharge un petit fichier public pour savoir si une nouvelle version existe. Elle n'envoie aucune donnée personnelle. Vous pouvez désactiver cette vérification.</dd></div>
         <div><dt>Ce site</dt><dd>Il compte les visites avec <a href="https://umami.is">Umami</a>, un outil open source. Il ne dépose aucun cookie, ne vous suit pas d'un site à l'autre et respecte le réglage « Ne pas me suivre ». L'application, elle, n'envoie rien de tel.</dd></div>
       </dl>
@@ -303,7 +305,7 @@
         <li><span>Lancez Soaro. Elle apparaît dans la barre de menus.</span></li>
       </ol>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/sebmafate/soaro/releases/latest">Télécharger Soaro 1.1.0</a>
+        <a class="btn primary" href="https://github.com/sebmafate/soaro/releases/latest">Télécharger Soaro 1.2.0</a>
         <a class="btn ghost" href="https://github.com/sebmafate/soaro">Code source</a>
       </div>
     </div>
